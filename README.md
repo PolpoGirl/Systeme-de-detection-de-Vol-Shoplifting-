@@ -1,8 +1,8 @@
-# 🔍 Système de Détection de Vol par Intelligence Artificielle
+# Système de Détection de Vol par Intelligence Artificielle
 
 ---
 
-## 📋 Table des matières
+## Table des matières
 
 - [Aperçu du projet](#aperçu-du-projet)
 - [Fonctionnalités](#fonctionnalités)
@@ -14,7 +14,7 @@
 
 ---
 
-## 📌 Aperçu du projet
+## Aperçu du projet
 
 Ce projet vise à développer un système intelligent et automatique capable des **comportement suspect et des actes de vol** en temps réel. Il analyse des flux vidéo pour identifier des activités suspectes et alerter les responsables de sécurité.
 
@@ -27,18 +27,18 @@ Détection de comportements de vol
 
 ---
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
-- 🎥 Détection en temps réel des personnes dans une scène
-- 🧠 Détection de comportements suspects via des modèles IA
-- 🚨 Système d'alerte automatique envoie d'email(notification)
-- 📊 Mini tableau de bord de surveillance
-- 🗂️ Enregistrement et archivage des incidents détectés
-- 📈 Statistiques et rapports de sécurité
+- Détection en temps réel des personnes dans une scène
+- Détection de comportements suspects via des modèles IA
+- Système d'alerte automatique envoie d'email(notification)
+- Mini tableau de bord de surveillance
+- Enregistrement et archivage des incidents détectés
+- Statistiques et rapports de sécurité
 
 ---
 
-## 🛠️ Technologies utilisées  
+## Technologies utilisées  
 
 | Technologie | Rôle |
 |---|---|
@@ -50,7 +50,7 @@ Détection de comportements de vol
 
 ---
 
-## ⚙️ Installation
+## Installation du repertoire
 
 ## Prérequis
 
@@ -71,14 +71,14 @@ source venv/bin/activate        # Linux / macOS
 venv\Scripts\activate           # Windows
 
 
-## 🚀 Utilisation
+## Commande d'utilisation
 
 # Lancer le système de détection
 python main.py
 
 ---
 
-## 🤝 Contributeurs
+## Contributeurs
 
 | Nom | Rôle |
 |---|---|
@@ -88,22 +88,15 @@ python main.py
 
 ---
 
-## 📄 Licence
-
-Ce projet est sous licence **Institut Ucac-Icam**.
-
----
-
-## 📞 Contact
+##  Contact
 
 Pour toute question ou suggestion :
-- 📧 Email : guydurentbebenembabe@gmail.com
-- 💼 LinkedIn : www.linkedin.com/in/guy-durent-bebene-mbabe-576152341
-- 🐙 GitHub : https://github.com/divhiljo
+- Email : guydurentbebenembabe@gmail.com
+- LinkedIn : www.linkedin.com/in/guy-durent-bebene-mbabe-576152341
 
 ---
 
-> ⚠️ **Avertissement :** Ce système est destiné à des usages légaux et éthiques uniquement. Assurez-vous de respecter les lois locales sur la surveillance et la protection des données personnelles.
+> **Avertissement :** Ce système est destiné à des usages légaux et éthiques uniquement. Assurez-vous de respecter les lois locales sur la surveillance et la protection des données personnelles.
 
 ## EXEMPLE
 
