@@ -1,4 +1,4 @@
-# Système de Détection comportamentale de vol par surveille par Intelligence Artificielle
+# Système de Détection comportamentale de vol superviser par une Intelligence Artificielle
 
 ---
 
